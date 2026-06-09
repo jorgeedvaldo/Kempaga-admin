@@ -35,13 +35,13 @@
 
         {{-- Cartão do merchant --}}
         <div class="flex items-center gap-3 p-4 rounded-2xl bg-gray-50 dark:bg-surface border border-gray-100 dark:border-gray-700/50 mb-5">
-            <img src="{{ dynamicStorage(path: 'storage/app/public/merchant') }}/{{ $merchantUser->merchant->logo }}"
+            {{-- <img src="{{ dynamicStorage(path: 'storage/app/public/merchant') }}/{{ $merchantUser->merchant->logo }}"
                  alt="{{ $merchantUser->merchant->store_name }}"
                  class="w-12 h-12 rounded-xl object-cover border border-gray-200 dark:border-gray-700 shrink-0">
             <div class="min-w-0 flex-1">
                 <p class="font-semibold text-gray-900 dark:text-white truncate">{{ $merchantUser->merchant->store_name }}</p>
                 <p class="text-xs text-gray-400 truncate">{{ $merchantUser->phone }}</p>
-            </div>
+            </div>--}}
             <div class="text-right shrink-0">
                 <p class="text-[10px] font-medium text-gray-400 uppercase tracking-wide">{{ translate('A pagar') }}</p>
                 <p class="text-lg font-bold text-primary leading-tight">{{ Helpers::set_symbol($paymentRecord->amount) }}</p>
